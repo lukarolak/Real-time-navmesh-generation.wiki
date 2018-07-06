@@ -1,18 +1,18 @@
+**07.07.2018**
+* Fixed an error that would occur when the worker would try to get to the position of an destroyed object
+* Added an option to add particle effect on tile change
+  * link will be provieded
+***
 **06.07.2018**
 * Reduced amount of time that it takes to play the game on large scale maps(eg. 100x100)
 * Added a system that changes terrain when a function is being done on it (eg.mining)
   * https://drive.google.com/drive/folders/1KvOrXc6xNPtTXcTHUCW67JjcYZc2bzZS?usp=sharing
-
 ***
-
 **05.07.2018** 
 * Cam movement, some click functionality, settings added to GameManager script
   * https://drive.google.com/drive/folders/16fROFBvso2cXKVVumNZxWdh4NXV2s_kn?usp=sharing
-
 ***
-
 **04.07.2018**
 * First upload!
   * https://drive.google.com/drive/folders/18gi4hYFSS6SFFE0kU7wPaSb8a1x3cE9r?usp=sharing
-
 ***
