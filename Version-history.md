@@ -1,5 +1,5 @@
 **07.07.2018**
-* Fixed an error that would occur when the worker would try to get to the position of an destroyed object
+* Fixed an error that would occur when the worker would try to get to the position of a destroyed object
 * Added an option to add particle effect on tile change
   * https://drive.google.com/drive/folders/1jevYxs7rT_YD1jIfEVY8HjJTvX-lkTf2?usp=sharing
 ***
