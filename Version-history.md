@@ -1,3 +1,10 @@
+**10.07.2018**
+* Fixed an error that would occur when the same task was assigned multiple times
+* Added UI
+* Added Inventory(can only be seen in scripts)
+* Player now automatically spawns on game start
+  * https://drive.google.com/drive/folders/1eKlG3t8aVdlWjhLazdVJLvaQLj51AAVS?usp=sharing
+***
 **07.07.2018**
 * Fixed an error that would occur when the worker would try to get to the position of a destroyed object
 * Added an option to add particle effect on tile change
